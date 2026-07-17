@@ -281,7 +281,6 @@ window · **Alt+F3** closes a window · **Alt+X** exits · the **mouse** works.
 | Sample | Demonstrates |
 |--------|--------------|
 | `accounts` | The classic tvDMX **Accounts** browse: a record grid through one picture (name, SSN mask, money, date, `WW:WW` time), plus an **F2** hex window (`F4` toggles edit, `Ctrl-G` goto). ![Accounts screenshot](./accounts.png)
-|
 | `personal` | `TDmxForm` — a single-record **EDIT RECORD** entry form with labels, input masks, enum pick-lists and checkbox/radio clusters. ![Personals screenshot](./personal.png) |
 | `workshop` | The "edit the template and the toolkit does the rest" generic browse — change two strings to describe any record. |
 | `wideshop` | A deliberately **very wide** record (26 columns) to exercise horizontal scrolling and the `◄`/`►` in-cell markers. |
