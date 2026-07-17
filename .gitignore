@@ -1,0 +1,16 @@
+# FPC build artifacts
+bin/
+*.exe
+*.o
+*.ppu
+*.a
+*.or
+*.res
+
+# demo data written at runtime
+*.dat
+
+# editor/OS cruft
+*.bak
+*~
+Thumbs.db
